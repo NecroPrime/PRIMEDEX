@@ -6,14 +6,14 @@ body {
 #pokedex {
   background-color: #d92b2f;
   width: 800px;
-  margin: 20px auto;        
+  margin: 20px auto;
   border: 5px solid black;
   border-radius: 20px;
 }
 
 #superior {
-  display: flex;            
-  align-items: center;      
+  display: flex;
+  align-items: center;
   background-color: #a31a1f;
   padding: 20px;
   border-bottom: 5px solid black;
@@ -25,7 +25,7 @@ body {
   height: 80px;
   background-color: #2fa8f0;
   border: 6px solid white;
-  border-radius: 50%;       
+  border-radius: 50%;
   margin-right: 20px;
 }
 
@@ -51,14 +51,14 @@ body {
 #pantalla {
   background-color: #a8e6c8;
   min-height: 300px;
-  padding: 15px;            
+  padding: 15px;
   border: 6px solid black;
   border-radius: 10px;
 }
 
 #controles {
   display: flex;
-  justify-content: space-between; 
+  justify-content: space-between;
   align-items: center;
   padding: 20px 40px;
 }
@@ -85,6 +85,63 @@ body {
   color: #555555;
   font-size: 60px;
   text-align: center;
-  line-height: 80px;        
+  line-height: 80px;
   border-radius: 10px;
+}
+
+.Pokemon {
+  width: 130px;
+  height: auto;
+  padding: 16px 8px;
+  box-sizing: border-box;
+  background: #c5e8d3;
+  border: 3px solid #2f6b4f;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-family: "Courier New", Courier, monospace;
+  color: #1f3d2f;
+}
+
+.Pokemon * {
+  margin: 0;
+}
+
+.sprite {
+  width: 100px;
+  height: 100px;
+  image-rendering: pixelated;
+  margin-bottom: 16px;
+}
+
+.Numero {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.Nombre {
+  font-size: 15px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.tipos {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tipos span {
+  display: block;
+}
+
+.tipos img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
 }
