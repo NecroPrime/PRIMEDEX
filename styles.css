@@ -108,6 +108,11 @@ body {
   transition: transform .15s;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
 .Pokemon:hover {
   transform: translateY(-4px);
   background:  rgb(224, 255, 224);
