@@ -105,6 +105,12 @@ body {
   font-family: "Courier New", Courier, monospace;
   color: #1f3d2f;
   margin: 10px;
+  transition: transform .15s;
+}
+
+.Pokemon:hover {
+  transform: translateY(-4px);
+  background:  rgb(224, 255, 224);
 }
 
 .sprite {
