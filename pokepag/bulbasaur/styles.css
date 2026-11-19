@@ -97,7 +97,16 @@ body {
 
 .pokemon {
     display: flex;
+    align-items: flex-start;   /* cada columna ocupa solo su altura */
     gap: 10px;
+    width: 100%;               /* ocupa todo el ancho de la pantalla */
+}
+
+.pokemon2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;       /* sprite, nombre y tipos en el mismo eje central */
+    flex-shrink: 0;            /* la columna no se encoge */
 }
 
 .sprite {
@@ -107,6 +116,7 @@ body {
 }
 
 .descripcion {
+    flex: 1;                   /* ocupa el espacio que queda a la derecha */
     text-align: right;
     color: #1f3d2f;
     font-family: 'Courier New', Courier, monospace;
@@ -121,7 +131,6 @@ body {
     color: #1f3d2f;
     font-family: 'Courier New', Courier, monospace;
     font-size: 15px;
-    margin-left: 10px;
 }
 
 .tipos {
