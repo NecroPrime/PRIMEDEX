@@ -97,16 +97,16 @@ body {
 
 .pokemon {
     display: flex;
-    align-items: flex-start;   /* cada columna ocupa solo su altura */
+    align-items: flex-start;  
     gap: 10px;
-    width: 100%;               /* ocupa todo el ancho de la pantalla */
+    width: 100%;              
 }
 
 .pokemon2 {
     display: flex;
     flex-direction: column;
-    align-items: center;       /* sprite, nombre y tipos en el mismo eje central */
-    flex-shrink: 0;            /* la columna no se encoge */
+    align-items: center;       
+    flex-shrink: 0;            
 }
 
 .sprite {
@@ -116,7 +116,7 @@ body {
 }
 
 .descripcion {
-    flex: 1;                   /* ocupa el espacio que queda a la derecha */
+    flex: 1;             
     text-align: right;
     color: #1f3d2f;
     font-family: 'Courier New', Courier, monospace;
@@ -183,4 +183,45 @@ body {
 .relleno {
   height: 100%;
   background-color: #1f3d2f;
+}
+
+.habilidades {
+    flex: 1;             
+    text-align: right;
+    color: #1f3d2f;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    margin: 10px;
+    font-size: 15px;
+    flex-direction: column;
+}
+
+.peso-altura {
+    flex: 1;             
+    text-align: right;
+    color: #1f3d2f;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    margin: 10px;
+    font-size: 15px;
+    flex-direction: column;
+}
+
+.evo-text {             
+    color: #1f3d2f;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 10px;
+    font-size: 20px;
+    margin-bottom: 0%;
+}
+
+.evo-img {
+    display: flex;
+    margin: 5%;
+    justify-content: left;
+    margin-top: 0%;
+}
+
+.Venusaur {
+    margin-left: 10px;
 }
