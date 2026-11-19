@@ -40,6 +40,10 @@ body {
 #luz-amarilla { background-color: yellow; }
 #luz-verde    { background-color: limegreen; }
 
+.pokemon2 p {
+    margin: 0;
+}
+
 #marco {
   background-color: #c8c8c8;
   padding: 20px;
@@ -89,4 +93,85 @@ body {
   text-align: center;
   line-height: 80px;
   border-radius: 10px;
+}
+
+.pokemon {
+    display: flex;
+    gap: 10px;
+}
+
+.sprite {
+    width: 200px;
+    height: 200px;
+    display: flex;
+}
+
+.descripcion {
+    text-align: right;
+    color: #1f3d2f;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    margin: 10px;
+    font-size: 15px;
+    flex-direction: column;
+}
+
+.datos {
+    text-align: center;
+    color: #1f3d2f;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+    margin-left: 10px;
+}
+
+.tipos {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+.planta {
+    width: 70px;
+    height: auto;
+    margin: 2%;
+}
+
+.veneno {
+    width: 70px;
+    height: auto;
+    margin: 2%;
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+  text-align: left;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 16px;
+  color: #1f3d2f;
+}
+
+.stat {
+  display: grid;
+  grid-template-columns: 100px 40px 1fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.stat-nombre {
+  font-weight: bold;
+}
+
+.barra {
+  height: 12px;
+  border: 2px solid #1f3d2f;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.relleno {
+  height: 100%;
+  background-color: #1f3d2f;
 }
