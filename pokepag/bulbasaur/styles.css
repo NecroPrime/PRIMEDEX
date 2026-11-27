@@ -242,4 +242,48 @@ a {
   font-weight: bold;
   text-align: center;
   cursor: pointer;
+  margin: 5%;
+}
+
+.Shiny {
+  background-color: #a8e6c8;
+  color: #1f3d2f;
+  border: 3px solid #1f3d2f;
+  border-radius: 8px;
+  padding: 8px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+  margin: 5%;
+}
+
+.Normal {
+  background-color: #a8e6c8;
+  color: #1f3d2f;
+  border: 3px solid #1f3d2f;
+  border-radius: 8px;
+  padding: 8px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+  margin: 5%;
+}
+
+.Anterior:hover {
+  transform: translateY(-4px);
+  background:  rgb(224, 255, 224);
+}
+
+.Shiny:hover {
+  transform: translateY(-4px);
+  background:  rgb(224, 255, 224);
+}
+
+.Normal:hover {
+  transform: translateY(-4px);
+  background:  rgb(224, 255, 224);
 }
